@@ -1,0 +1,8 @@
+{
+  "name": "Real Time Interpreter App",
+  "description": "For communication  with People through sign language interpreting. ",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
